@@ -239,10 +239,10 @@ class $modify(PlayLayer) {
 		PlayLayer::startGame();
 	}
 
-	bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-		WindowsZoomManager::get()->onResume();
-		return PlayLayer::init(level, useReplay, dontCreateObjects);
-	}
+	bool init(GJGameLevel* level, bool dontCreateObjects) {
+    if (!PlayLayer::init(level, dontCreateObjects)) return false;
+    // veya mevcut yapıya göre: return PlayLayer::init(level, dontCreateObjects);
+
 };
 
 class $modify(CCScheduler) {
