@@ -240,9 +240,8 @@ class $modify(PlayLayer) {
 	}
 
 	bool init(GJGameLevel* level, bool dontCreateObjects) {
-    if (!PlayLayer::init(level, dontCreateObjects)) return false;
-    // veya mevcut yapıya göre: return PlayLayer::init(level, dontCreateObjects);
-
+		return PlayLayer::init(level, dontCreateObjects);
+	}
 };
 
 class $modify(CCScheduler) {
